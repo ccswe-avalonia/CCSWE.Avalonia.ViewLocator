@@ -81,6 +81,10 @@ The source-generator structure and incremental-pipeline patterns in this library
 [`Immediate.Handlers`](https://github.com/viceroypenguin/Immediate.Handlers) projects (MIT). Thank you for the
 clear, production-hardened reference.
 
+## Contributing
+
+Issues and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 [MIT](LICENSE.md) © Cory Charlton / CCSWE.
