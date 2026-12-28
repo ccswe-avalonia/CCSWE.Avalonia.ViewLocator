@@ -6,7 +6,7 @@
     <PackageVersion Include="Avalonia" Version="12.2.2" />
     <PackageVersion Include="Avalonia.Desktop" Version="12.2.2" />
     <PackageVersion Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3" />
-    <PackageVersion Include="CCSWE.Avalonia.Material" Version="12.5.7" />
+    <PackageVersion Include="CCSWE.Avalonia.Material" Version="12.6.1" />
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.13.0" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.16" />
@@ -21,6 +21,6 @@
     <PackageVersion Include="Verify.SourceGenerators" Version="2.5.0" />
   </ItemGroup>
   <ItemGroup>
-    <GlobalPackageReference Include="Meziantou.Polyfill" Version="1.0.176" PrivateAssets="all" />
+    <GlobalPackageReference Include="Meziantou.Polyfill" Version="1.0.177" PrivateAssets="all" />
   </ItemGroup>
 </Project>
